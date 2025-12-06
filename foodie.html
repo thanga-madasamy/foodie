@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Foodie Login</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #fff5f5, #fff8e1, #f1f8e9);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    .container {
+      width: 380px;
+      background: rgba(255, 255, 255, 0.8);
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      padding: 40px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .container::before {
+      content: center;
+      position: absolute;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(255,182,193,0.3), transparent 60%);
+      top: -200px;
+      left: -200px;
+      animation: float 6s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(20px); }
+    }
+
+    /*.logo {
+      text-align: center;
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    .logo span {
+      font-size: 22px;
+      color: #e63946;
+      display: block;
+    }*/
+
+    h2 {
+      text-align: center;
+      color: #e63946;
+      font-size: 26px;
+      margin-bottom: 20px;
+      animation: fadeIn 1.2s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    input[type="email"], input[type="password"] {
+      padding: 12px 15px;
+      border: 1px solid #ccc;
+      border-radius: 12px;
+      outline: none;
+      font-size: 15px;
+      transition: 0.3s;
+    }
+
+    input:focus {
+      border-color: #e63946;
+      box-shadow: 0 0 5px rgba(230, 57, 70, 0.4);
+    }
+
+    .btn {
+      background: #e63946;
+      color: white;
+      border: none;
+      border-radius: 12px;
+      padding: 12px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #d62828;
+    }
+
+    .links {
+      text-align: center;
+      margin-top: 10px;
+      font-size: 14px;
+    }
+
+    .links a {
+      color: #e63946;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+
+    .links a:hover {
+      text-decoration: underline;
+    }
+
+    /*.emoji {
+      position: absolute;
+      font-size: 40px;
+      opacity: 0.8;
+      animation: floatEmoji 5s infinite ease-in-out;
+    }
+*/
+    @keyframes floatEmoji {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+   .burger{
+    position: relative;
+    text-align: center;
+    font-size: 40px;
+      opacity: 0.8;
+      animation: floatEmoji 5s infinite ease-in-out;
+   }
+
+/*
+    .emoji.burger { text-align: center; animation-delay: 0s; }
+    .emoji.pizza { top: 80%; right: 20px; animation-delay: 1s; }
+    .emoji.coffee { bottom: 20px; left: 40%; animation-delay: 2s; }*/
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="burger">🍔</div>
+    <h2>Login to Your Account</h2>
+
+    <form>
+      <input type="email" placeholder="Enter your email" required />
+      <input type="password" placeholder="Enter your password" required />
+      <button class="btn" type="submit">Login</button>
+    </form>
+
+    <div class="links">
+      <p><a href="#">Forgot Password?</a></p>
+      <p>Don't have an account? <a href="#">Sign up</a></p>
+    </div>
+  </div>
+</body>
+</html>
